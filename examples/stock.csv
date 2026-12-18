@@ -1,0 +1,10 @@
+SKU,Item Name,Closing Stock,Open PO,Lead Time Days,Lead Time Std Days,MOQ,Case Pack,Unit Cost,Supplier
+TEA-ASSAM-250,Assam tea 250 g,0,0,10,2,100,24,210,Brahmaputra Tea Co
+TEA-GREEN-100,Green tea 100 g,25,0,10,2,50,12,160,Brahmaputra Tea Co
+CUP-STEEL-2,"Steel cup, pair",30,60,12,3,40,10,180,Moradabad Metalworks
+HONEY-500,Raw honey 500 g,140,0,7,1,60,12,290,Hill Apiaries
+SPICE-KIT,Masala gift kit,40,0,14,4,20,5,420,Kerala Spice House
+KETTLE-1L,Electric kettle 1 L,400,0,21,5,50,10,650,Delhi Appliances
+JAR-GLASS,Glass storage jar,120,0,15,0,100,20,95,Firozabad Glass
+COFFEE-FILTER,Filter coffee 500 g,180,0,8,1,50,10,340,Nilgiri Roasters
+TEA-MASALA-NEW,Masala chai 250 g (new),30,0,10,2,50,24,230,Brahmaputra Tea Co
