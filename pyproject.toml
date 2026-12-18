@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reorderplan"
+version = "0.1.0"
+description = "Reorder points, safety stock and a supplier-grouped purchase list from sales and stock CSVs, with stockout, dead-stock and overstock alerts"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = ["openpyxl>=3.1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+reorderplan = "reorderplan.cli:main"
+
+[tool.setuptools]
+packages = ["reorderplan"]
